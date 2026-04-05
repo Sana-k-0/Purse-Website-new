@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:cursive;
+}
+
+body{
+    background-image: url(./assets/background3.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header{
+    background-color: rgb(178, 134, 158);
+    padding:15px 20px;
+    position: sticky;
+    top: 0px;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+
+.logo img{
+    width:90px;
+    height:70px;   
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 20px;
+    color:black;
+    font-weight: bold;
+    
+}
+
+.links a:hover{
+    color:  beige;
+}
+
+.links{
+    list-style: none;
+    display: flex;
+    gap:30px;
+    flex-wrap: wrap;
+} 
+
+
+button{
+    background-color:beige;
+    border: 2px solid;
+    padding:5px;
+    color:rgb(0, 0, 0);
+    cursor: pointer;
+    border-radius: 50px;
+    width:120px;
+    font-weight: bold;    
+}
+
+button:hover{
+    background-color:  rgb(186, 177, 127);
+}
+
+/* Contact us */
+
+.heroform img{
+    width:100%;
+}
+
+.form{
+    text-align: center;
+   
+}
+.form2{
+    margin-bottom: 30px;
+    margin-top: 20px;
+
+}
+
+
+/* Footer */
+
+footer{
+    display: flex;
+    background-color: rgb(178, 134, 158);
+    justify-content: space-around;
+    font-size: 18px;
+    padding:15px 20px;
+    line-height: 2;
+}
+
+.footer-contents ul li a{
+    text-decoration: none;
+    color:black;
+    }
+
+.footer-contents ul li{
+    list-style-type:none;
+}
+
+.footer-contents ul li a:hover{
+    color: beige;
+}
+
+
+@media (max-width:800px){
+    .content{
+        display:none;
+    }
+    .icon img{
+        width:50px;
+        height:40px;
+    }
+}
+
+@media (min-width:800px){
+    .icon img{
+        display:none;
+    }
+
+    .icon{
+        display:none;
+    }
+}
+@media (max-width:500px){
+    button{
+        width:50px;
+    }
+    header{
+        width:100%;
+    }
+}
+
+@media (max-width:500px){
+    
+    .heroform{
+        width:110%;
+    }
+    footer{
+        width:100%;
+    }
+    .but2{
+        width:100px;
+    }
+}
+
+
+
+@media (max-width:380px){
+    .heroform{
+        width:130%;
+    }
+    header{
+        width:120%;
+    }
+    footer{
+        width:120%;
+    }
+    .form2{
+        margin-left: 95px;
+        .form{
+            text-align: center;
+        }
+        
+    }
+    
+}
